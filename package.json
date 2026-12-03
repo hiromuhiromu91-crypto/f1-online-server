@@ -1,0 +1,9 @@
+{
+  "name": "f1-online-server",
+  "version": "1.0.0",
+  "description": "F1 27 3D online room server (static files + WebSocket)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
